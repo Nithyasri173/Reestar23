@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin:0;
+}
+.container{
+    margin:20px;
+}
+.section-one{
+    background-color: black;
+    color:white;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+
+
+.section-two__dish{
+    text-align: center;
+    width:190px;
+    height:380px;
+    border:solid 1px black;
+    display: inline-block;
+    font-weight: bolder;
+    
+}
+
+.section-two__dish img{
+    width:180px;
+    height:280px;
+}
+.order{
+    color: white;
+    background-color: black;
+}
+.section-two{
+   margin-top:10px;
+   padding-left: 400px;
+   
+}
+
+.section-three{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 9px;
+    padding:20px;
+}
+.section-three table{
+    margin-left: 620px;
+}
+.section-three table input{
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+.section-three__button{
+    padding:5px 150px;
+    background-color: yellow;
+    border: none;
+}
+
